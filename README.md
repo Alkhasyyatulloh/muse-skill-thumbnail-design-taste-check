@@ -1,5 +1,9 @@
 # Thumbnail Design Taste Check Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A thumbnail design taste check skill for Muse AI that checks video thumbnails for taste, hierarchy, and honest click appeal at small size.
 
 This thumbnail design taste check is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable thumbnail design taste check workflow instead of improvising each time.
